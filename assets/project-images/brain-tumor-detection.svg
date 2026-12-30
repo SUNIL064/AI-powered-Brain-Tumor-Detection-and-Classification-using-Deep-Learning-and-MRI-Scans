@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Brain Tumor Detection deep learning pipeline illustration">
+  <defs>
+    <pattern id="subtleGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#E5DFD5" stroke-width="0.75"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect width="800" height="500" fill="#F4F1EB"/>
+  <rect width="800" height="500" fill="url(#subtleGrid)" opacity="0.65"/>
+
+  <!-- Subtle outer editorial border -->
+  <rect x="28" y="28" width="744" height="444" rx="8" fill="#FFFFFF" stroke="#DDD6C9" stroke-width="1"/>
+
+  <!-- Top bar header -->
+  <line x1="28" y1="80" x2="772" y2="80" stroke="#EAE4DA" stroke-width="1"/>
+  <circle cx="56" cy="54" r="4.5" fill="#C9C0B1"/>
+  <circle cx="72" cy="54" r="4.5" fill="#DDD6C9"/>
+  <circle cx="88" cy="54" r="4.5" fill="#E9E3D8"/>
+  <text x="112" y="58" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="500" fill="#6B7280" letter-spacing="0.06em">MRI ANALYSIS PIPELINE</text>
+  <rect x="646" y="42" width="102" height="24" rx="4" fill="#EAF0ED"/>
+  <text x="697" y="58" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" font-weight="600" fill="#234E3F" letter-spacing="0.04em">ACADEMIC ML</text>
+
+  <!-- Stage 1: MRI Input & OpenCV Preprocessing -->
+  <g transform="translate(64, 128)">
+    <rect width="194" height="248" rx="6" fill="#F8F6F1" stroke="#DDD6C9" stroke-width="1"/>
+    <text x="20" y="30" font-family="JetBrains Mono, monospace, sans-serif" font-size="10" fill="#234E3F" font-weight="600">01 / PREPROCESSING</text>
+
+    <!-- Stylized abstract brain MRI scan frame -->
+    <rect x="24" y="50" width="146" height="124" rx="4" fill="#1C2430"/>
+    <!-- Subtle concentric brain silhouette contours -->
+    <ellipse cx="97" cy="112" rx="44" ry="50" fill="none" stroke="#4A5A6A" stroke-width="1.2"/>
+    <path d="M 97 66 C 72 68, 60 88, 60 112 C 60 138, 74 156, 97 158 C 97 132, 97 92, 97 66 Z" fill="#283444" stroke="#64748B" stroke-width="1"/>
+    <path d="M 97 66 C 122 68, 134 88, 134 112 C 134 138, 120 156, 97 158 C 97 132, 97 92, 97 66 Z" fill="#2D3B4C" stroke="#64748B" stroke-width="1"/>
+    <!-- Internal sulci hint lines -->
+    <path d="M 74 90 Q 84 96 80 108" fill="none" stroke="#8FA0B2" stroke-width="1" stroke-linecap="round" opacity="0.65"/>
+    <path d="M 72 120 Q 82 128 76 140" fill="none" stroke="#8FA0B2" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+    <path d="M 118 92 Q 108 100 112 112" fill="none" stroke="#8FA0B2" stroke-width="1" stroke-linecap="round" opacity="0.65"/>
+    <!-- Region of interest highlight box -->
+    <rect x="103" y="106" width="24" height="24" rx="2" fill="none" stroke="#7CB39E" stroke-width="1.5" stroke-dasharray="3 2"/>
+    <circle cx="115" cy="118" r="5" fill="#7CB39E" opacity="0.45"/>
+    <!-- Corner crop brackets -->
+    <path d="M 34 66 L 34 58 L 42 58 M 152 58 L 160 58 L 160 66 M 34 158 L 34 166 L 42 166 M 152 166 L 160 166 L 160 158" fill="none" stroke="#7CB39E" stroke-width="1.2" opacity="0.8"/>
+
+    <text x="97" y="200" text-anchor="middle" font-family="Lora, Georgia, serif" font-size="14" font-weight="600" fill="#1C2430">MRI Image Input</text>
+    <text x="97" y="220" text-anchor="middle" font-family="Inter, sans-serif" font-size="11.5" fill="#5A6472">OpenCV normalization</text>
+    <text x="97" y="235" text-anchor="middle" font-family="Inter, sans-serif" font-size="11.5" fill="#5A6472">&amp; image preparation</text>
+  </g>
+
+  <!-- Connector Arrow 1 -->
+  <g stroke="#234E3F" stroke-width="1.4" fill="none">
+    <line x1="258" y1="252" x2="296" y2="252"/>
+    <polyline points="290,247 296,252 290,257" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Stage 2: TensorFlow Deep Learning -->
+  <g transform="translate(303, 128)">
+    <rect width="194" height="248" rx="6" fill="#F8F6F1" stroke="#234E3F" stroke-width="1.2"/>
+    <text x="20" y="30" font-family="JetBrains Mono, monospace, sans-serif" font-size="10" fill="#234E3F" font-weight="600">02 / DEEP LEARNING</text>
+
+    <!-- Minimal neural layer graphic -->
+    <g transform="translate(26, 62)">
+      <!-- Connections Layer 1 -> Layer 2 -->
+      <g stroke="#CBD5D0" stroke-width="1">
+        <line x1="18" y1="20" x2="72" y2="10"/>
+        <line x1="18" y1="20" x2="72" y2="46"/>
+        <line x1="18" y1="54" x2="72" y2="10"/>
+        <line x1="18" y1="54" x2="72" y2="46"/>
+        <line x1="18" y1="54" x2="72" y2="82"/>
+        <line x1="18" y1="88" x2="72" y2="46"/>
+        <line x1="18" y1="88" x2="72" y2="82"/>
+        <!-- Layer 2 -> Layer 3 -->
+        <line x1="72" y1="10" x2="124" y2="34"/>
+        <line x1="72" y1="46" x2="124" y2="34"/>
+        <line x1="72" y1="46" x2="124" y2="70"/>
+        <line x1="72" y1="82" x2="124" y2="70"/>
+      </g>
+      <!-- Input nodes -->
+      <circle cx="18" cy="20" r="6.5" fill="#FFFFFF" stroke="#234E3F" stroke-width="1.5"/>
+      <circle cx="18" cy="54" r="6.5" fill="#FFFFFF" stroke="#234E3F" stroke-width="1.5"/>
+      <circle cx="18" cy="88" r="6.5" fill="#FFFFFF" stroke="#234E3F" stroke-width="1.5"/>
+      <!-- Hidden nodes -->
+      <circle cx="72" cy="10" r="7" fill="#EAF0ED" stroke="#234E3F" stroke-width="1.5"/>
+      <circle cx="72" cy="46" r="8" fill="#234E3F" stroke="#234E3F" stroke-width="1.5"/>
+      <circle cx="72" cy="82" r="7" fill="#EAF0ED" stroke="#234E3F" stroke-width="1.5"/>
+      <!-- Output nodes -->
+      <circle cx="124" cy="34" r="7" fill="#EAF0ED" stroke="#234E3F" stroke-width="1.5"/>
+      <circle cx="124" cy="70" r="7" fill="#FFFFFF" stroke="#8C9993" stroke-width="1.5"/>
+      <!-- Layer labels -->
+      <text x="18" y="110" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" fill="#6B7280">Input</text>
+      <text x="72" y="110" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" fill="#6B7280">Layers</text>
+      <text x="124" y="110" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" fill="#6B7280">Output</text>
+    </g>
+
+    <text x="97" y="200" text-anchor="middle" font-family="Lora, Georgia, serif" font-size="14" font-weight="600" fill="#1C2430">TensorFlow Model</text>
+    <text x="97" y="220" text-anchor="middle" font-family="Inter, sans-serif" font-size="11.5" fill="#5A6472">Feature extraction &amp;</text>
+    <text x="97" y="235" text-anchor="middle" font-family="Inter, sans-serif" font-size="11.5" fill="#5A6472">tumor classification</text>
+  </g>
+
+  <!-- Connector Arrow 2 -->
+  <g stroke="#234E3F" stroke-width="1.4" fill="none">
+    <line x1="497" y1="252" x2="535" y2="252"/>
+    <polyline points="529,247 535,252 529,257" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Stage 3: Scikit-learn Analysis -->
+  <g transform="translate(542, 128)">
+    <rect width="194" height="248" rx="6" fill="#F8F6F1" stroke="#DDD6C9" stroke-width="1"/>
+    <text x="20" y="30" font-family="JetBrains Mono, monospace, sans-serif" font-size="10" fill="#234E3F" font-weight="600">03 / EVALUATION</text>
+
+    <!-- Stylized clean evaluation checklist card -->
+    <rect x="24" y="54" width="146" height="114" rx="4" fill="#FFFFFF" stroke="#E3DDD3" stroke-width="1"/>
+    <!-- Row 1 -->
+    <rect x="38" y="72" width="16" height="16" rx="3" fill="#EAF0ED"/>
+    <path d="M 42 80 L 45 83 L 50 77" fill="none" stroke="#234E3F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="64" y="76" width="84" height="8" rx="2" fill="#E3DDD3"/>
+    <!-- Row 2 -->
+    <rect x="38" y="102" width="16" height="16" rx="3" fill="#EAF0ED"/>
+    <path d="M 42 110 L 45 113 L 50 107" fill="none" stroke="#234E3F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="64" y="106" width="68" height="8" rx="2" fill="#D4CFC5"/>
+    <!-- Row 3 -->
+    <rect x="38" y="132" width="16" height="16" rx="3" fill="#234E3F"/>
+    <path d="M 42 140 L 45 143 L 50 137" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="64" y="136" width="90" height="8" rx="2" fill="#234E3F" opacity="0.28"/>
+
+    <text x="97" y="200" text-anchor="middle" font-family="Lora, Georgia, serif" font-size="14" font-weight="600" fill="#1C2430">Model Analysis</text>
+    <text x="97" y="220" text-anchor="middle" font-family="Inter, sans-serif" font-size="11.5" fill="#5A6472">Scikit-learn development</text>
+    <text x="97" y="235" text-anchor="middle" font-family="Inter, sans-serif" font-size="11.5" fill="#5A6472">&amp; evaluation workflow</text>
+  </g>
+
+  <!-- Subtle bottom caption bar -->
+  <line x1="64" y1="414" x2="736" y2="414" stroke="#EAE4DA" stroke-width="1"/>
+  <text x="64" y="440" font-family="Inter, sans-serif" font-size="11" fill="#6B7280">Stack: Python · OpenCV · TensorFlow · Scikit-learn</text>
+  <text x="736" y="440" text-anchor="end" font-family="JetBrains Mono, monospace, sans-serif" font-size="10.5" fill="#9CA3AF">PROJECT 01</text>
+</svg>
